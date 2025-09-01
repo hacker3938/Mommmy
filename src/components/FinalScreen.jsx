@@ -12,7 +12,7 @@ export default function FinalScreen() {
   const [showOverlay, setShowOverlay] = useState(false)
   const messageRef = useRef(null)
 
-  const proposalMessage = `Harpreet,
+  const proposalMessage = `Mumma/Mommy,
 
 I’m not just proposing to you again I’m claiming you. Your body, your pussy, your soul, your moans they’re mine. And I’ll prove it every time I fuck you raw until you’re shaking, drenched, and ruined for anyone else.
 
